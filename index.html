@@ -41,7 +41,9 @@
         // 当页面加载完成后初始化
         window.addEventListener('DOMContentLoaded', function() {
             // 指向你准备好的 timeline.json 文件
-            var timeline = new TL.Timeline('timeline-embed', 'timeline.json');
+            var timeline = new TL.Timeline('timeline-embed', 'timeline.json', {
+            language: 'zh-cn'
+        });
         });
     </script>
 </body>
