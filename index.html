@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 更新了网页标题，使其更符合当前内容 -->
+    <title>人工智能发展史：从数学理论到现代AI</title>
+    
+    <!-- 引入 TimelineJS 的 CSS 样式 -->
+    <link title="timeline-styles" rel="stylesheet" href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css">
+    
+    <!-- 简洁的自定义样式 -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9; /* 浅灰色背景，看起来更柔和 */
+            font-family: sans-serif;
+        }
+        /* 让时间轴容器在页面中垂直和水平居中，并占满屏幕高度 */
+        #timeline-embed {
+            width: 100%;
+            height: 100vh; 
+            max-width: 1200px; /* 限制最大宽度，防止在超宽显示器上拉伸过度 */
+            margin: 0 auto;
+            border-radius: 8px; /* 添加一点圆角，更现代 */
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 时间轴的容器 -->
+    <div id="timeline-embed"></div>
+
+    <!-- 引入 TimelineJS 的核心 JS 文件 -->
+    <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>
+    
+    <!-- 初始化时间轴 -->
+    <script>
+        // 当页面加载完成后初始化
+        window.addEventListener('DOMContentLoaded', function() {
+            // 指向你准备好的 timeline.json 文件
+            var timeline = new TL.Timeline('timeline-embed', 'timeline.json');
+        });
+    </script>
+</body>
+</html>
